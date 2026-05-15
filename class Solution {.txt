@@ -1,0 +1,48 @@
+ class Solution {
+    public int removeDuplicates(int[] nums) {
+        int cm = 1;
+        int of = 0;
+        int count = 1;
+
+        while(cm<nums.length){
+            if(nums[cm] != nums[of]){
+                nums[of+1] = nums[cm];
+                of++;
+                count++;
+
+            }
+            cm++;
+        }
+        return count;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int officer=0;
+int unique=1;
+int cm=1;
+int n=nums.length;
+while(cm<n){
+if(nums[cm]!=nums[cm+1{
+  officer=
+  
